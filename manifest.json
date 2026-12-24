@@ -1,7 +1,7 @@
 {
   "id": "filtre_mods_emeraude",
   "name": "Mod List Filter",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "api": 2,
   "entry": "main.lua",
   "profile": "content",
@@ -9,5 +9,6 @@
   "games": ["ruby", "sapphire", "emerald"],
   "game_version": ">=0.3.78",
   "permissions": ["engine_internals"],
+  "github": "Rapi-shiny/gen1recomp-mod-list-filter",
   "description": "Opens the MODS menu in Ruby, Sapphire and Emerald with only the mods enabled for the current game. Select FILTER to show all installed mods."
 }

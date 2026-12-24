@@ -20,8 +20,16 @@ A small UI mod for [Gen1Recomp Deluxe](https://github.com/bryanthaboi/gen1recomp
 2. In the Gen1Recomp launcher, open **MODS → Import mod .zip** and select the ZIP.
 3. Enable **Mod List Filter** for **Ruby**, **Sapphire** or **Emerald**, then launch or restart the game.
 
-If the launcher reports that the mod is already installed, remove the previous version and import the new ZIP.
+### Updating from the launcher
+
+If you have v1.1.0 or earlier, remove that copy and import v1.1.1 or later once. The older packages do not contain the GitHub repository information needed by the updater.
+
+After that, open **MODS → Check for updates** in the launcher and choose **Update** for **Mod List Filter** when a newer release is available.
 
 ## In-game controls
 
 Open **START → MODS**, then press **A** on the first row to switch between **ENABLED** and **ALL**. When you reopen the manager, it starts in **ENABLED** again.
+
+## Publishing a release
+
+Bump the version in `manifest.json`, then run **Actions → Publish mod release** on `main`. The workflow publishes a versioned release with the installable ZIP attached, so the launcher's updater can find it.
