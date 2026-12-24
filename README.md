@@ -11,7 +11,7 @@ A small UI mod for [Gen1Recomp Deluxe](https://github.com/bryanthaboi/gen1recomp
 ## Requirements
 
 - Gen1Recomp Deluxe and an imported copy of **Pokémon Emerald**. The mod declares **v0.3.78** as its minimum engine version.
-- The English build passed headless tests for manifest validation, mod startup and menu navigation using the **v0.3.78** engine files. The original French build was confirmed working in-game on **v0.4.20**.
+- The English build passed headless tests for manifest validation, mod startup and menu navigation using the **v0.3.78** engine files. The English build was also tested in-game on **v0.4.20**.
 - The mod uses the `engine_internals` permission to add the filter to the built-in menu. It needs no extra mod or file imports.
 
 ## Installation
@@ -19,8 +19,6 @@ A small UI mod for [Gen1Recomp Deluxe](https://github.com/bryanthaboi/gen1recomp
 1. Download the installable ZIP from [Releases](../../releases/latest).
 2. In the Gen1Recomp launcher, open **MODS → Import mod .zip** and select the ZIP.
 3. Enable **Mod List Filter** for **Emerald**, then launch or restart the game.
-
-If you installed the earlier French build, remove **Filtre des mods** from the launcher before importing this version. Both builds use the same mod ID.
 
 ## In-game controls
 
