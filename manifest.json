@@ -1,13 +1,13 @@
 {
   "id": "filtre_mods_emeraude",
   "name": "Mod List Filter",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "api": 2,
   "entry": "main.lua",
   "profile": "content",
   "category": "UI",
-  "games": ["emerald"],
+  "games": ["ruby", "sapphire", "emerald"],
   "game_version": ">=0.3.78",
   "permissions": ["engine_internals"],
-  "description": "Opens Emerald's MODS menu with only the mods enabled for this game. Select FILTER at the top to show all installed mods."
+  "description": "Opens the MODS menu in Ruby, Sapphire and Emerald with only the mods enabled for the current game. Select FILTER to show all installed mods."
 }
